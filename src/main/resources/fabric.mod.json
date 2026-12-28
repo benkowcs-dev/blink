@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "blinkbypass",
+	"version": "${version}",
+	"name": "Blink",
+	"description": "Blink module",
+	"environment": "client",
+	"entrypoints": {"client": ["dev.blinkbypass.BlinkMenu"]},
+	"mixins": [
+		"blinkbypass.mixins.json",
+		"glassui.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}

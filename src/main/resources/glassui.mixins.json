@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "dev.glassui.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"GlassGuiMixin",
+		"GlassRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

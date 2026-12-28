@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.blinkbypass.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ConnectionMixin",
+		"LocalPlayerMixin",
+		"MinecraftMixin",
+		"PacketListenerMixin",
+		"LevelRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
